@@ -426,6 +426,10 @@ for_window [class="gajim"] floating enable, resize set 1080 720, move position c
 # Rustdesk
 for_window [class="Rustdesk"] floating enable, resize set 1080 720, move position center
 
+# Gerenciador de Rede
+for_window [class="Nm-connection-editor"] floating enable, resize set 720 480, move position center
+
+
 ####################################################################
 #                           R E S I Z E                            #
 ####################################################################
