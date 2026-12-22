@@ -96,7 +96,6 @@ bindsym $win+Shift+e exec --no-startup-id "i3-nagbar -t warning -m 'Você deseja
 bindsym $win+x exec --no-startup-id $HOME/.local/bin/lockscreen
 # bindsym $win+x exec --no-startup-id betterlockscreen -l dim -t "Digite a senha para Desbloquear"
 
-
 # Iniciar Gravação de Tela (SimpleScreenRecorder)
 bindsym $win+F8 exec --no-startup-id simplescreenrecorder --start-hidden # -> Inicia o ssr
 bindsym $win+Shift+s exec --no-startup-id killall simplescreenrecorder # -> Mata o ssr
@@ -107,6 +106,8 @@ bindsym $win+Return exec --no-startup-id i3-sensible-terminal
 # Fechar janela focada
 bindsym $win+Shift+q kill
 
+# Menu de Energia Alt + F4
+bindsym Mod1+F4 exec --no-startup-id ~/.config/polybar/scripts/powermenu.sh
 
 ####################################################################
 #                            RECURSOS                              #
