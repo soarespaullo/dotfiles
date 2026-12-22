@@ -449,36 +449,43 @@ ramp-5-foreground = #ff0000
 ;====================   MÓDULO POWEMENU     ====================;
 
 [module/powermenu]
-type = custom/menu
+type = custom/text
+content = "  "
+content-foreground = ${colors.primary}
+content-underline = #D8DEE9
+click-left = ~/.config/polybar/scripts/powermenu.sh
 
-expand-right = true
+;[module/powermenu]
+;type = custom/menu
 
-format-spacing = 2
+;expand-right = true
 
-label-open = "  "
-label-open-foreground = ${colors.primary}
-format-underline = #D8DEE9
-label-close = | Cancelar
-label-close-foreground = ${colors.alert}
-label-separator =|
-label-separator-foreground = ${colors.foreground}
+;format-spacing = 2
 
-menu-0-0 = "Sair"
-menu-0-0-exec = menu-open-1
-menu-0-1 = "Suspender"
-menu-0-1-exec = menu-open-2
-menu-0-2 = "Reiniciar"
-menu-0-2-exec = menu-open-3
-menu-0-3 = "Desligar"
-menu-0-3-exec = menu-open-4
-menu-1-0 = "Sair AGORA!"
-menu-1-0-exec = i3-msg exit
-menu-2-0 = "Suspender AGORA!"
-menu-2-0-exec = systemctl suspend
-menu-3-0 = "Reiniciar AGORA!"
-menu-3-0-exec = systemctl reboot
-menu-4-0 = "Desligar AGORA!"
-menu-4-0-exec = systemctl poweroff
+;label-open = "  "
+;label-open-foreground = ${colors.primary}
+;format-underline = #D8DEE9
+;label-close = | Cancelar
+;label-close-foreground = ${colors.alert}
+;label-separator =|
+;label-separator-foreground = ${colors.foreground}
+
+;menu-0-0 = "Sair"
+;menu-0-0-exec = menu-open-1
+;menu-0-1 = "Suspender"
+;menu-0-1-exec = menu-open-2
+;menu-0-2 = "Reiniciar"
+;menu-0-2-exec = menu-open-3
+;menu-0-3 = "Desligar"
+;menu-0-3-exec = menu-open-4
+;menu-1-0 = "Sair AGORA!"
+;menu-1-0-exec = i3-msg exit
+;menu-2-0 = "Suspender AGORA!"
+;menu-2-0-exec = systemctl suspend
+;menu-3-0 = "Reiniciar AGORA!"
+;menu-3-0-exec = systemctl reboot
+;menu-4-0 = "Desligar AGORA!"
+;menu-4-0-exec = systemctl poweroff
 
 ;====================   IGNORE OPTIONS     ====================;
 
