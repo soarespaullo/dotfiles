@@ -17,7 +17,7 @@ NO="Não"
 rofi_cmd() {
     rofi -dmenu \
         -show-icons \
-        -p "Sistema" \
+        -p "Gestão de Energia" \
         -theme "$THEME"
 }
 
