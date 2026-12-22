@@ -18,7 +18,9 @@ rofi_cmd() {
     rofi -dmenu \
         -show-icons \
         -p "Gestão de Energia" \
-        -theme "$THEME"
+        -theme "$THEME" \
+        -me-select-entry "" \
+        -me-accept-entry "MousePrimary"
 }
 
 # Menu de Confirmação (2 colunas centralizadas)
@@ -27,11 +29,14 @@ confirm_cmd() {
         -show-icons \
         -p "Confirmar?" \
         -theme "$THEME" \
+        -me-select-entry "" \
+        -me-accept-entry "MousePrimary" \
         -theme-str 'window { width: 340px; }' \
         -theme-str 'listview { columns: 2; lines: 1; }'
 }
 
 confirm_exit() {
+    sleep 0.15
     CHOICE=$(printf "%s\0icon\x1fdialog-ok\n%s\0icon\x1fdialog-cancel\n" "$YES" "$NO" | confirm_cmd)
     [[ "$CHOICE" == "$YES" ]]
 }
