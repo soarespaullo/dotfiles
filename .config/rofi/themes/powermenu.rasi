@@ -1,0 +1,97 @@
+/* ~/.config/rofi/themes/powermenu.rasi */
+
+* {
+    background:     #404552;
+    background-alt: #4C566A;
+    foreground:     #FFFFFF;
+    selected:       #2E3440;
+
+    background-color: transparent;
+    text-color:       @foreground;
+    border-color:     @selected;
+    font:             "Ubuntu 11";
+}
+
+window {
+    transparency:     "real";
+    location:         center;
+    anchor:           center;
+    fullscreen:       false;
+    width:            680px;
+    border:           4px;
+    border-radius:    0px;
+    border-color:     @selected;
+    background-color: @background;
+    padding:          0px;
+}
+
+mainbox {
+    spacing:          16px;
+    padding:          20px;
+    children:         [ "inputbar", "listview" ];
+}
+
+/* Cabeçalho superior limpo (sem uptime) */
+inputbar {
+    spacing:          0px;
+    padding:          0px 0px 12px 0px;
+    border:           0px 0px 2px 0px;
+    border-color:     @selected;
+    children:         [ "prompt" ];
+}
+
+prompt {
+    background-color: @selected;
+    text-color:       @foreground;
+    padding:          8px 16px;
+    border:           0px;
+    border-radius:    0px;
+    font:             "Ubuntu Bold 11";
+}
+
+/* Grade Horizontal de Ícones */
+listview {
+    columns:          5;
+    lines:            1;
+    cycle:            true;
+    dynamic:          true;
+    layout:           vertical;
+    spacing:          12px;
+    scrollbar:        false;
+}
+
+/* Botões não selecionados */
+element {
+    orientation:      vertical;
+    padding:          20px 10px;
+    spacing:          10px;
+    border:           1px;
+    border-radius:    0px;
+    border-color:     @selected;
+    background-color: @background-alt;
+    text-color:       @foreground;
+    cursor:           pointer;
+}
+
+/* Botão selecionado: borda na mesma cor do menu (#2E3440) */
+element selected.normal {
+    background-color: @selected;
+    text-color:       @foreground;
+    border:           1px;
+    border-color:     @selected;
+}
+
+element-icon {
+    size:             3.2em;
+    horizontal-align: 0.5;
+    vertical-align:   0.5;
+    cursor:           inherit;
+}
+
+element-text {
+    font:             "Ubuntu Bold 10";
+    horizontal-align: 0.5;
+    vertical-align:   0.5;
+    text-color:       inherit;
+    cursor:           inherit;
+}
