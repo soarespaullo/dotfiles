@@ -3,7 +3,6 @@
   <a href="https://github.com/soarespaullo/dotfiles" target="_blank"><img src="https://img.shields.io/github/repo-size/soarespaullo/dotfiles?label=Reposit%C3%B3rio&style=for-the-badge&logo=github&logoColor=white" alt="Tamanho do Repositório"></a>
   <a href="https://github.com/soarespaullo/dotfiles/graphs/contributors" target="_blank"><img src="https://img.shields.io/github/contributors/soarespaullo/dotfiles?label=Contribuidores&style=for-the-badge&logo=github&logoColor=white" alt="Contribuidores"></a>
   <a href="https://github.com/ellerbrock/open-source-badges/" target="_blank"><img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-E34F26?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source Love"></a>
-  <a href="https://liberapay.com/soarespaullo/" target="_blank"><img src="https://img.shields.io/badge/Liberapay-Apoiar-F6C915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Liberapay"></a>
 </div>
 
 ![screenshot](/screenshots/dotfiles.png)
