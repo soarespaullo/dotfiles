@@ -1,7 +1,10 @@
-[![Meu Telegram](https://img.shields.io/badge/Meu-Telegram-red)](https://t.me/soarespaullo)
-![GitHub repo size](https://img.shields.io/github/repo-size/soarespaullo/dotfiles?label=Repositorio)
-![GitHub contributors](https://img.shields.io/github/contributors/soarespaullo/config?label=contribuidores)
-[![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
+<div align="left">
+  <a href="https://t.me/soarespaullo" target="_blank"><img src="https://img.shields.io/badge/Telegram-Contato-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Meu Telegram"></a>
+  <a href="https://github.com/soarespaullo/dotfiles" target="_blank"><img src="https://img.shields.io/github/repo-size/soarespaullo/dotfiles?label=Reposit%C3%B3rio&style=for-the-badge&logo=github&logoColor=white" alt="Tamanho do Repositório"></a>
+  <a href="https://github.com/soarespaullo/dotfiles/graphs/contributors" target="_blank"><img src="https://img.shields.io/github/contributors/soarespaullo/dotfiles?label=Contribuidores&style=for-the-badge&logo=github&logoColor=white" alt="Contribuidores"></a>
+  <a href="https://github.com/ellerbrock/open-source-badges/" target="_blank"><img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-E34F26?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source Love"></a>
+  <a href="https://liberapay.com/soarespaullo/" target="_blank"><img src="https://img.shields.io/badge/Liberapay-Apoiar-F6C915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Liberapay"></a>
+</div>
 
 ![screenshot](/screenshots/dotfiles.png)
 
